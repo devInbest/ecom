@@ -6,7 +6,7 @@ import {
 } from '@tabler/icons-react';
 import Image from 'next/image';
 
-import ourStoryImg from '@/assets/images/banners/ourStoryImg.jpg';
+import ourStoryImg from '@/assets/generated/banners/ourStoryImg.jpg';
 
 import classes from './OurStorySection.module.scss';
 

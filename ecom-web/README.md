@@ -76,3 +76,21 @@ Point the RN app at the same `API_URL`, store the JWT from OTP/Google, and reuse
 ## Brand
 
 Brand name: **NONSENSE**. Configured via `.env` (`NEXT_PUBLIC_APP_NAME`) and `apps/web/src/constants/site.js`.
+
+## Storefront image memory on Render
+
+Run `pnpm --filter @forma/web build` from `ecom-web` so the prebuild scripts run.
+The banner preparation step creates JPEG copies with a maximum edge of 2400px
+in `apps/web/src/assets/generated/banners`. Components import these copies;
+the full-resolution originals in `src/assets/images/banners` remain untouched.
+Generated copies are ignored by Git and also prepared before `pnpm dev:web`.
+
+This keeps the Next.js runtime from decoding the original photos, some of which
+exceed 60 megapixels. The image optimizer uses one native processing thread and
+limits inputs to 16 million pixels and 6 MB. Resize larger uploaded or remote
+images before using them. These limits reduce memory pressure; they do not cap
+the total process memory under arbitrary traffic.
+
+The November 2026 fix was checked with 36 cold image-optimization requests at
+six concurrent requests: local Next.js peak RSS dropped from approximately
+948 MB to 257 MB. Production memory depends on traffic and the hosting platform.

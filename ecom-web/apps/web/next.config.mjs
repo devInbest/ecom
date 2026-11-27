@@ -15,7 +15,13 @@ const nextConfig = {
   turbopack: {
     root: monorepoRoot,
   },
+  experimental: {
+    // Limit native image-processing threads on small Render instances.
+    imgOptConcurrency: 1,
+    imgOptMaxInputPixels: 16_000_000,
+  },
   images: {
+    maximumResponseBody: 6_000_000,
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "lh3.googleusercontent.com" },

@@ -1,8 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 
-import menFashionModel1 from '@/assets/images/banners/menFashionModel-1.jpg';
-import womenFashionModel1 from '@/assets/images/banners/womenFashionModel-1.jpg';
+import menFashionModel1 from '@/assets/generated/banners/menFashionModel-1.jpg';
+import womenFashionModel1 from '@/assets/generated/banners/womenFashionModel-1.jpg';
 
 import classes from './GenderShopSection.module.scss';
 

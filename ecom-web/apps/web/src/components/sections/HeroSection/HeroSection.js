@@ -3,21 +3,21 @@
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 
-import heroBanner1 from '@/assets/images/banners/heroBanner1.jpg';
-import heroBanner2 from '@/assets/images/banners/heroBanner2.jpg';
-import heroBanner3 from '@/assets/images/banners/heroBanner3.jpg';
-import heroBanner4 from '@/assets/images/banners/heroBanner4.jpg';
-import heroBanner5 from '@/assets/images/banners/heroBanner5.jpg';
-import menBanner1 from '@/assets/images/banners/men/menBanner1.jpg';
-import menBanner2 from '@/assets/images/banners/men/menBanner2.jpg';
-import menBanner3 from '@/assets/images/banners/men/menBanner3.jpg';
-import menBanner4 from '@/assets/images/banners/men/menBanner4.jpg';
-import menBanner5 from '@/assets/images/banners/men/menBanner5.jpg';
-import womenBanner1 from '@/assets/images/banners/women/womenBaneer1.jpg';
-import womenBanner2 from '@/assets/images/banners/women/womenBaneer2.jpg';
-import womenBanner3 from '@/assets/images/banners/women/womenBaneer3.jpg';
-import womenBanner4 from '@/assets/images/banners/women/womenBaneer4.jpg';
-import womenBanner5 from '@/assets/images/banners/women/womenBaneer5.jpg';
+import heroBanner1 from '@/assets/generated/banners/heroBanner1.jpg';
+import heroBanner2 from '@/assets/generated/banners/heroBanner2.jpg';
+import heroBanner3 from '@/assets/generated/banners/heroBanner3.jpg';
+import heroBanner4 from '@/assets/generated/banners/heroBanner4.jpg';
+import heroBanner5 from '@/assets/generated/banners/heroBanner5.jpg';
+import menBanner1 from '@/assets/generated/banners/men/menBanner1.jpg';
+import menBanner2 from '@/assets/generated/banners/men/menBanner2.jpg';
+import menBanner3 from '@/assets/generated/banners/men/menBanner3.jpg';
+import menBanner4 from '@/assets/generated/banners/men/menBanner4.jpg';
+import menBanner5 from '@/assets/generated/banners/men/menBanner5.jpg';
+import womenBanner1 from '@/assets/generated/banners/women/womenBaneer1.jpg';
+import womenBanner2 from '@/assets/generated/banners/women/womenBaneer2.jpg';
+import womenBanner3 from '@/assets/generated/banners/women/womenBaneer3.jpg';
+import womenBanner4 from '@/assets/generated/banners/women/womenBaneer4.jpg';
+import womenBanner5 from '@/assets/generated/banners/women/womenBaneer5.jpg';
 
 import classes from './HeroSection.module.scss';
 

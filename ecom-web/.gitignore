@@ -50,3 +50,6 @@ uploads/
 
 # generated from src/assets/Products
 apps/web/public/products/
+
+# resized banner copies generated before dev/build; originals stay in source
+apps/web/src/assets/generated/
